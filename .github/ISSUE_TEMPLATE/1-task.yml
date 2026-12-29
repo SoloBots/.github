@@ -1,6 +1,7 @@
 name: Task
 description: A small change with a clear end
 labels: [enhancement]
+projects: ["SoloBots/1"]
 body:
   - type: markdown
     attributes:

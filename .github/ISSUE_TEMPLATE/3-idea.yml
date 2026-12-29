@@ -1,6 +1,7 @@
 name: Idea
 description: Something bigger that could make us better
 labels: [idea]
+projects: ["SoloBots/1"]
 body:
   - type: textarea
     id: idea
