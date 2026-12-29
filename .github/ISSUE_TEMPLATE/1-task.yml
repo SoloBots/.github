@@ -1,0 +1,37 @@
+name: Task
+description: A small change with a clear end
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep it small: one pull request should be enough. Split bigger topics into several tasks, and link them.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What is missing or annoying today, and what gets better? Write it so that someone new to the project understands it.
+    validations:
+      required: true
+  - type: textarea
+    id: todo
+    attributes:
+      label: What to do
+      description: The steps, with links to the files that have to change.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: How can everyone check that it's finished? A test, a number, or something you can see.
+      placeholder: In a 2D game, all robots stand at their kick-off position before SET.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Good to know
+      description: Issues that have to be done first, ideas for the solution, links.

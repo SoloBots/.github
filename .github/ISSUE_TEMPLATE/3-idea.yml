@@ -1,0 +1,30 @@
+name: Idea
+description: Something bigger that could make us better
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What would it be? An example helps more than a description.
+    validations:
+      required: true
+  - type: textarea
+    id: helps
+    attributes:
+      label: How it helps us
+      description: Does it win games, save time, or make the project more fun?
+    validations:
+      required: true
+  - type: textarea
+    id: first
+    attributes:
+      label: A small first version
+      description: The smallest thing that already shows whether the idea works.
+    validations:
+      required: true
+  - type: textarea
+    id: risk
+    attributes:
+      label: What could go wrong
+      description: What we would need first, and what might not work out.
