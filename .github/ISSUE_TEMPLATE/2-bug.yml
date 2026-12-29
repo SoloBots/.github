@@ -1,0 +1,54 @@
+name: Bug
+description: Something doesn't work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What did you see, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to repeat it
+      description: The steps or the command. If you can't repeat it, say what happened just before.
+      placeholder: |
+        1. solo core deploy -H ...
+        2. Start the program on the robot
+        3. It exits right away
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen
+      multiple: true
+      options:
+        - On the robot
+        - 2D simulator
+        - 3D simulator
+        - On my PC
+        - On the website
+        - In the app
+        - On the HPC cluster
+        - Somewhere else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The commit, or the version of the program or app.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error message or log
+      description: Only the important part. Remove passwords and tokens first.
+      render: text
+  - type: textarea
+    id: notes
+    attributes:
+      label: Good to know
+      description: What you have tried, pictures or videos, a guess at the cause.
